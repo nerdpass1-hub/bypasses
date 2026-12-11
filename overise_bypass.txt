@@ -1,0 +1,1 @@
+{"appid": "2668510", "launch": "PlayRDR.exe"}
